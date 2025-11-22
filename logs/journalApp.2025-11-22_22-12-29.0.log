@@ -1,0 +1,2 @@
+2025-11-22 22:12:29 DEBUG org.mongodb.driver.cluster - Updating cluster description to  {type=STANDALONE, servers=[{address=localhost:27017, type=STANDALONE, roundTripTime=1.9 ms, state=CONNECTED}]
+2025-11-22 22:12:29 DEBUG org.mongodb.driver.cluster - Checking status of localhost:27017
